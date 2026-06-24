@@ -1,0 +1,9 @@
+body{
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+img[src="1.webp"] {
+    width: 25%;
+    height: auto;
+}
